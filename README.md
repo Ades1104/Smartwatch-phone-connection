@@ -8,11 +8,11 @@
 
 ## Compilar
 
-Necesita Java 17 o superior y, en Ubuntu, `aapt apksigner zipalign dalvik-exchange`. Como `android.jar` se usa `android-all` 14 de Robolectric (Maven Central).
+Necesita Java 17 o superior, `zip` y, del SDK oficial de Android, `build-tools` 36 y `platforms/android-34`.
 
 ```bash
 echo 'tu-contraseña' > firma.pass
-ANDROID_JAR=/ruta/android.jar ./compilar.sh
+BT=/ruta/build-tools/36.0.0 ANDROID_JAR=/ruta/platforms/android-34/android.jar ./compilar.sh
 ```
 
 `firma.keystore` y `firma.pass` no se suben. Para actualizar una app ya instalada hay que usar la misma firma; si falta, se crea una nueva.
