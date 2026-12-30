@@ -1,0 +1,10 @@
+# Firma: nunca se sube
+*.keystore
+*.jks
+firma.pass
+.env*
+# Generado
+build/
+*.apk
+*.idsig
+*.zip
